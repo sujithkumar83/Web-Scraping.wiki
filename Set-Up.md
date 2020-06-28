@@ -9,9 +9,14 @@
 
 # Scrapy Options
 * Batch: Type in _Scrapy batch_ in console. This basically kicks off a benchmarking test on your pc to understand the performance. 
+
 ![Fig 1: Scrapy Batch command stats](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Scrapy%20batch.png)
+
 * Fetch: This will fetch the HTML markup for the website you specify. Typing in _scrapy fetch https://www.google.com/_ gets you google.com's raw html
+
 ![Fig 2: Scrapy Fetch (fetch raw HTML from target website](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Scrapy%20fetch.png)
+
 * Rest of the commands
+
 ![Fig 3: Rest of Scrapy commands](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Scrapy%20other%20commands.png)
 
