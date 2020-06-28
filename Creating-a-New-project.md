@@ -9,3 +9,4 @@
 ![Fig 2: Spider Class example](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Spider%20class%20example.png)
 
 * Making changes to the spider class, esp chnanging to https
+![Fig 3: Spider modified with changes](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Spider%20class%20example-%20chnage%20to%20https.png)
