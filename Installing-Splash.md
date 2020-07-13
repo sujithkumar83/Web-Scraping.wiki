@@ -22,7 +22,7 @@
 * For listing all the containers `docker container --ls all`
 * For listing all active containers `docker container --ls`
 * Other commands below
-[Docker Container Commands](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Docker%20Commands.png)
+![Fig 1: Docker Container Commands](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Docker%20Commands.png)
 
 # Resources
 * Instructions and Guildelines- CONFIGURATION SECTION [Scrapy-Splash Github](https://github.com/scrapy-plugins/scrapy-splash)
