@@ -22,6 +22,7 @@
 * For listing all the containers `docker container --ls all`
 * For listing all active containers `docker container --ls`
 * Other commands below
+
 ![Fig 1: Docker Container Commands](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Docker%20Commands.png)
 
 # Resources
