@@ -16,6 +16,11 @@
 # Install Docker Toolbox (Don't fr Enterprise Windows)
 * Link for downloading the Docker toolbox [Docker Toolbox](https://github.com/docker/toolbox/releases)
 
+# Installing Splash
+* Open command prompt
+* type in `docker pull scrapinghub/splash`
+* Type in `docker run -it -p 8050:4050 scrapinghub/splash`
+
 # Basic Docker commands
 * For internal ip of the docker container `docker inspect -f "{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}" f2f794021087`
 * For Docker IP search for `Added by Docker Desktop' in C:\Windows\System32\drivers\etc\hosts` file
