@@ -13,7 +13,18 @@
 # For Windows home users. 
 * Open Turn windows features on or off. Then uncheck  hyper v
 
+# Install Docker Toolbox (Don't fr Enterprise Windows)
+* Link for downloading the Docker toolbox [Docker Toolbox](https://github.com/docker/toolbox/releases)
+
+# Basic Docker commands
+* For internal ip of the docker container `docker inspect -f "{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}" f2f794021087`
+* For Docker IP search for `Added by Docker Desktop' in C:\Windows\System32\drivers\etc\hosts` file
+* For listing all the containers `docker container --ls all`
+* For listing all active containers `docker container --ls`
+* Other commands below
+[Docker Container Commands](https://github.com/sujithkumar83/Web-Scraping/blob/master/imgs/Docker%20Commands.png)
+
 # Resources
 * Instructions and Guildelines- CONFIGURATION SECTION [Scrapy-Splash Github](https://github.com/scrapy-plugins/scrapy-splash)
-* 
+
 
